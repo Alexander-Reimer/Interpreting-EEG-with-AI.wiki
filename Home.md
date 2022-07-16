@@ -45,6 +45,4 @@ LEARNING_RATE = 0.002
 
 You can also create multiple config files and switch between them by replacing ``include("config.jl")`` with ``include("config2.jl")`` or whatever you named the file.
 
-# Documentation
-
-The detailed documentation of all parameters can be found [here](https://github.com/AR102/Interpreting-EEG-with-AI/wiki/Documentation).
+The details of all parameters can be found in the documentation.
