@@ -1,1 +1,1 @@
-Made and maintained by Alexander Reimer and Matteo Friedrich
+Developed and maintained by Alexander Reimer and Matteo Friedrich
