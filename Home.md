@@ -1,7 +1,3 @@
-## Table of Contents  
-1. [Introduction](#introduction)  
-2. [Installation](#installation)
-3. [Usage](#usage)
 # Introduction
 
 This is a project by Alexander Reimer and Matteo Friedrich.
@@ -14,19 +10,28 @@ We're just at the beginnings ourselves, however, and also want to learn and grow
 
 # Installation
 
-You just need to clone this GitHub Repository:
+1. Clone this GitHub Repository: \
+    ``git clone https://github.com/AR102/Interpreting-EEG-with-AI``
 
-```git clone https://github.com/AR102/Interpreting-EEG-with-AI```
+2. Create the file __config.jl__ in the folder __src__.
 
-When executing the program, your working directory should be in _src_.
+To update, use ``git pull``.
 
 # Usage
 
-The way this program is structured, it should be able to run by default. So the first think you should do is execute _main.jl_ in _src_ and check if any errors occur.
+When executing the program, your working directory should be in __src__.
 
-If there aren't, you can start customizing the program! The parameters we intend you to change are bold, but of course you can change anything you'd like!
+The way this program is made, it should be able to run by default. So the first think you should do is execute __train.jl__ in __src__ and check if any errors occur.
 
-For example:
+This file is responsible for training the neural network. The files __gather_data.jl__ and __main.jl__ are responsible for collecting your own training/test data and using the BCI live, respectively. However, they aren't finished yet.
+
+If there aren't any errors or problems, you can start customizing the program! 
+
+You can put your own configuration in the __config.jl__ file you created during the installation.
+
+You can look at the default parameters in __default_config.jl__.
+
+Some examples you could put into your config file:
 
 ```
 # Decrease number of available EEG channels to 8
@@ -37,3 +42,9 @@ NUM_CHANNELS = 8
 # Increase learning rate to 0.002
 LEARNING_RATE = 0.002
 ```
+
+You can also create multiple config files and switch between them by replacing ``include("config.jl")`` with ``include("config2.jl")`` or whatever you named the file.
+
+# Documentation
+
+The detailed documentation of all parameters can be found [here](Documentation.md).
