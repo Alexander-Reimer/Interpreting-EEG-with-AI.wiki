@@ -1,3 +1,4 @@
+[comment]: <> "LTeX: language=en-US"
 # Introduction
 
 This is a project by Alexander Reimer and Matteo Friedrich.
@@ -11,11 +12,11 @@ We're just at the beginnings ourselves, however, and also want to learn and grow
 # Installation
 
 1. Clone this GitHub Repository: \
-    ``git clone https://github.com/AR102/Interpreting-EEG-with-AI``
+    `git clone https://github.com/AR102/Interpreting-EEG-with-AI`
 
 2. Create the file __config.jl__ in the folder __src__.
 
-To update, use ``git pull``.
+To update, use `git pull`.
 
 # Usage
 
@@ -33,16 +34,24 @@ You can look at the default parameters in __default_config.jl__.
 
 Some examples you could put into your config file:
 
-```
+```julia
 # Decrease number of available EEG channels to 8
 NUM_CHANNELS = 8
 ```
 
-```
+```julia
 # Increase learning rate to 0.002
 LEARNING_RATE = 0.002
 ```
 
-You can also create multiple config files and switch between them by replacing ``include("config.jl")`` with ``include("config2.jl")`` or whatever you named the file.
+You can also create multiple config files and switch between them by replacing
+```julia
+include("config.jl")`
+```
+with
+```julia
+include("myconfig.jl")
+```
+or whatever you named the file.
 
-The details of all parameters can be found in the documentation.
+The details of all parameters can be found in the [documentation](https://github.com/AR102/Interpreting-EEG-with-AI/wiki/Documentation).
