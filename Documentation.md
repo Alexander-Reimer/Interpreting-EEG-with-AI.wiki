@@ -55,7 +55,6 @@ Of course, you can define your own function with the first input being the model
 
 Example:
 ```julia
-myloss(ŷ, y) = (y - ŷ)^2 # Mean Squared Error
+myloss(ŷ, y) = (y - ŷ) ^ 2 # Mean Squared Error
 OPTIMIZER = myloss
 ```
-
